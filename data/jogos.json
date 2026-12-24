@@ -1,0 +1,32 @@
+[
+    {
+        "id": "adivinha",
+        "nome": "Adivinha o Número",
+        "descricao": "Descobre o número secreto com o menor número de tentativas.",
+        "modulo": "adivinha"
+    },
+    {
+        "id": "ppt",
+        "nome": "Pedra, Papel ou Tesoura",
+        "descricao": "Vence o computador: primeiro a 3 vitórias ganha.",
+        "modulo": "pedra_papel_tesoura"
+    },
+    {
+        "id": "forca",
+        "nome": "Jogo da Forca",
+        "descricao": "Descobre a palavra escondida antes de errares 6 vezes.",
+        "modulo": "forca"
+    },
+    {
+        "id": "galo",
+        "nome": "Jogo do Galo",
+        "descricao": "Faz 3 em linha antes do computador.",
+        "modulo": "galo"
+    },
+    {
+        "id": "vinte_e_um",
+        "nome": "Vinte e Um",
+        "descricao": "Chega o mais perto possível de 21 sem passar.",
+        "modulo": "vinte_e_um"
+    }
+]
